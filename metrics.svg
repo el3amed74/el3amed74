@@ -219,14 +219,14 @@
                         <rect x="0" y="0" width="460" height="8" fill="white" rx="5"/>
                     </mask>
                     <rect mask="url(#languages-bar)" x="0" y="0" width="0" height="8" fill="#d1d5da"/>
-                    <rect mask="url(#languages-bar)" x="0" y="0" width="185.4091326298091" height="8" fill="#4F5D95"/>
-                    <rect mask="url(#languages-bar)" x="185.4091326298091" y="0" width="126.26006449299973" height="8" fill="#f1e05a"/>
-                    <rect mask="url(#languages-bar)" x="311.66919712280884" y="0" width="74.93607461230683" height="8" fill="#663399"/>
-                    <rect mask="url(#languages-bar)" x="386.6052717351157" y="0" width="60.40418697069588" height="8" fill="#f7523f"/>
-                    <rect mask="url(#languages-bar)" x="447.0094587058116" y="0" width="6.101118962749782" height="8" fill="#e34c26"/>
-                    <rect mask="url(#languages-bar)" x="453.1105776685614" y="0" width="3.5569803417425665" height="8" fill="#c6538c"/>
-                    <rect mask="url(#languages-bar)" x="456.667558010304" y="0" width="2.9440018276871474" height="8" fill="#1d365d"/>
-                    <rect mask="url(#languages-bar)" x="459.61155983799114" y="0" width="0.3884401620089831" height="8" fill="#878787"/>
+                    <rect mask="url(#languages-bar)" x="0" y="0" width="185.42638392053334" height="8" fill="#4F5D95"/>
+                    <rect mask="url(#languages-bar)" x="185.42638392053334" y="0" width="126.24967325106053" height="8" fill="#f1e05a"/>
+                    <rect mask="url(#languages-bar)" x="311.67605717159387" y="0" width="74.92990735043826" height="8" fill="#663399"/>
+                    <rect mask="url(#languages-bar)" x="386.60596452203214" y="0" width="60.40456330930259" height="8" fill="#f7523f"/>
+                    <rect mask="url(#languages-bar)" x="447.01052783133474" y="0" width="6.100616838792406" height="8" fill="#e34c26"/>
+                    <rect mask="url(#languages-bar)" x="453.11114467012715" y="0" width="3.5566876011721225" height="8" fill="#c6538c"/>
+                    <rect mask="url(#languages-bar)" x="456.66783227129923" y="0" width="2.943759535435961" height="8" fill="#1d365d"/>
+                    <rect mask="url(#languages-bar)" x="459.6115918067352" y="0" width="0.38840819326479986" height="8" fill="#878787"/>
                 </svg>
                 <div class="field center horizontal-wrap fill-width">
                     <div class="field center no-wrap language">
@@ -2273,13 +2273,18 @@
                                 <path fill="#ebedf0" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,2 0,1 z"/>
                                 <path fill="#ebedf0" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,1 1.7,2 z"/>
                             </g>
+                            <g transform="translate(-3.4, 8)">
+                                <path fill="#ebedf0" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
+                                <path fill="#ebedf0" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,2 0,1 z"/>
+                                <path fill="#ebedf0" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,1 1.7,2 z"/>
+                            </g>
                         </g>
                     </g>
                 </svg>
             </section>
             <footer>
                 <span>These metrics include private contributions</span>
-                <span>Last updated 15 Dec 2026, 17:27:28  with lowlighter/metrics@3.34.0-beta</span>
+                <span>Last updated 16 Dec 2026, 10:30:36  with lowlighter/metrics@3.34.0-beta</span>
             </footer>
         </div>
         <div xmlns="http://www.w3.org/1999/xhtml" id="metrics-end"></div>
